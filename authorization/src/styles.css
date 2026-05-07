@@ -1,0 +1,146 @@
+:root {
+  color: #18211b;
+  background: #f3f6ef;
+  font-family: Verdana, Geneva, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background:
+    linear-gradient(90deg, rgba(24, 33, 27, 0.06) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(24, 33, 27, 0.06) 1px, transparent 1px),
+    #f3f6ef;
+  background-size: 28px 28px;
+}
+
+.access-layout {
+  width: min(920px, 100%);
+  display: grid;
+  gap: 22px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #45704b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 13ch;
+  margin-bottom: 14px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.25rem, 6vw, 4.2rem);
+  line-height: 0.98;
+}
+
+.lead {
+  max-width: 62ch;
+  line-height: 1.6;
+}
+
+.profile-switcher {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(92px, 1fr));
+  width: min(420px, 100%);
+  border: 1px solid #18211b;
+  background: #fffdfa;
+}
+
+.profile {
+  min-height: 44px;
+  border: 0;
+  border-right: 1px solid #18211b;
+  background: transparent;
+  color: #18211b;
+  cursor: pointer;
+}
+
+.profile:last-child {
+  border-right: 0;
+}
+
+.profile.active {
+  background: #18211b;
+  color: #fffdfa;
+}
+
+.roles {
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 0;
+  padding: 8px 12px;
+  border: 1px solid #45704b;
+  background: #fffdfa;
+}
+
+.sections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.protected-card,
+.access-denied {
+  min-height: 178px;
+  padding: 20px;
+  border: 1px solid #18211b;
+  background: #fffdfa;
+}
+
+.protected-card h2 {
+  margin-bottom: 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.protected-card p {
+  line-height: 1.5;
+}
+
+.access-denied {
+  display: grid;
+  align-items: center;
+  color: #8f2f27;
+  font-weight: 700;
+}
+
+.profile:focus-visible {
+  outline: 3px solid #2f80ed;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .page-shell {
+    padding: 20px;
+    place-items: start;
+  }
+
+  .sections-grid {
+    grid-template-columns: 1fr;
+  }
+}
